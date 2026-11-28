@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "2.0.0",
+  "profile": {
+    "fullName": "Jordan Taylor",
+    "professionalHeadline": "Software Engineer | Distributed Systems & Cloud Infrastructure",
+    "email": "jordan.taylor@example.com",
+    "phone": "+1 (555) 019-2834",
+    "location": "Seattle, WA, United States",
+    "githubUrl": "https://github.com/example/jordantaylor",
+    "linkedinUrl": "https://linkedin.com/in/example-jordan-taylor",
+    "portfolioUrl": "https://jordantaylor.example.com",
+    "summary": "Forward-thinking Computer Science student specializing in distributed systems, concurrent programming, and cloud architectures. Proven foundation in building high-throughput backend services, designing resilient relational data models, and optimizing runtime execution across Linux environments. Passionate about algorithmic problem-solving and maintainable software engineering.",
+    "isSummaryDraft": false,
+    "showSummary": true
+  },
+  "privacy": {
+    "age": "",
+    "gender": "",
+    "religion": "",
+    "dateOfBirth": "",
+    "showAge": false,
+    "showGender": false,
+    "showReligion": false,
+    "showDateOfBirth": false
+  },
+  "presentation": {
+    "templateId": "modern",
+    "theme": "taupe",
+    "layout": "editorial-two-col",
+    "showPhotoPlaceholder": false,
+    "photoUrl": "",
+    "printEmptyEducationLines": false,
+    "typography": "system-sans",
+    "skillsFormat": "compact-grouped",
+    "designConfig": {
+      "modern": {
+        "mainBg": "#ffffff",
+        "sidebarBg": "#c4b5a0",
+        "headerBg": "#e8e0d5",
+        "accentColor": "#141414",
+        "fontFamily": "sans",
+        "headingColor": "#141414",
+        "bodyTextColor": "#292524",
+        "secondaryTextColor": "#57534e",
+        "nameColor": "#141414",
+        "sidebarPosition": "left",
+        "sidebarWidth": 32,
+        "headerHeight": 8,
+        "showHeader": true,
+        "isInverted": false
+      },
+      "jakes": {
+        "fontFamily": "serif",
+        "headingColor": "#000000",
+        "bodyTextColor": "#111827",
+        "accentColor": "#000000",
+        "sectionDivider": true
+      }
+    },
+    "sectionVisibility": {
+      "summary": true,
+      "education": true,
+      "skills": true,
+      "projects": true,
+      "certifications": true,
+      "achievements": true,
+      "leadership": true,
+      "experience": true,
+      "demographics": false,
+      "codingProfiles": false,
+      "spokenLanguages": false
+    }
+  },
+  "education": [
+    {
+      "id": "edu-synth-1",
+      "type": "undergraduate",
+      "institution": "Pacific Coast University",
+      "qualification": "B.S. in Computer Science",
+      "major": "Software Systems & Cloud Computing",
+      "currentStudyStage": "Senior Year, Expected Graduation May 2026",
+      "startYear": "2022",
+      "expectedCompletionYear": "2026",
+      "cgpaOrResult": "3.85 / 4.00",
+      "location": "Seattle, WA",
+      "includeInCv": true,
+      "showCurriculumProgression": true,
+      "notes": "",
+      "curriculumProgression": [
+        {
+          "period": "Years 1–2 (Core Foundations)",
+          "minor": "Mathematics",
+          "genericCourse": "Applied Probability & Statistics",
+          "notes": ""
+        },
+        {
+          "period": "Years 3–4 (Advanced Systems)",
+          "minor": "Computer Systems & Networking",
+          "genericCourse": "Distributed Databases",
+          "notes": ""
+        }
+      ],
+      "relevantCoursework": [
+        "Data Structures & Algorithms",
+        "Operating Systems Principles",
+        "Database Management Systems",
+        "Computer Networks",
+        "Distributed Computing"
+      ]
+    },
+    {
+      "id": "edu-synth-2",
+      "type": "senior_secondary",
+      "qualificationTitle": "High School Diploma (Advanced STEM Honors)",
+      "schoolName": "Westlake Science Academy",
+      "board": "State Department of Education",
+      "stream": "Science & Mathematics",
+      "passingYear": "2022",
+      "result": "94.8%",
+      "location": "Seattle, WA",
+      "includeInCv": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-languages",
+      "categoryName": "Programming Languages",
+      "description": "Languages utilized in production code and systems engineering.",
+      "items": [
+        { "name": "Python", "level": "Proficient", "description": "FastAPI, NumPy, Automation" },
+        { "name": "TypeScript", "level": "Proficient", "description": "React, Node.js, Next.js" },
+        { "name": "Go (Golang)", "level": "Intermediate", "description": "Concurrency, Goroutines, Microservices" },
+        { "name": "C++", "level": "Intermediate", "description": "Algorithms, Systems Foundations" },
+        { "name": "SQL", "level": "Proficient", "description": "PostgreSQL, SQLite, Indexing" }
+      ]
+    },
+    {
+      "id": "skill-frameworks",
+      "categoryName": "Frameworks & Developer Tools",
+      "description": "Full-stack web technologies and developer toolchains.",
+      "items": [
+        { "name": "React 19", "level": "", "description": "" },
+        { "name": "Next.js (App Router)", "level": "", "description": "" },
+        { "name": "Node.js", "level": "", "description": "" },
+        { "name": "Docker", "level": "", "description": "Containerization & Multi-stage builds" },
+        { "name": "Git & GitHub Actions", "level": "", "description": "CI/CD automated pipelines" },
+        { "name": "Linux / POSIX", "level": "", "description": "Shell scripting & server admin" }
+      ]
+    },
+    {
+      "id": "skill-databases",
+      "categoryName": "Databases & Storage Engines",
+      "description": "Relational and in-memory storage architectures.",
+      "items": [
+        { "name": "PostgreSQL", "level": "", "description": "Complex joins, indexing, query plans" },
+        { "name": "SQLite", "level": "", "description": "WAL mode, embedded storage" },
+        { "name": "Redis", "level": "", "description": "In-memory caching, message queuing" }
+      ]
+    },
+    {
+      "id": "skill-systems",
+      "categoryName": "Systems & Software Engineering",
+      "description": "Core computer science and architectural competencies.",
+      "items": [
+        { "name": "Data Structures & Algorithms", "level": "", "description": "" },
+        { "name": "Distributed System Patterns", "level": "", "description": "" },
+        { "name": "RESTful API & RPC Design", "level": "", "description": "" },
+        { "name": "Concurrency & Multi-threading", "level": "", "description": "" },
+        { "name": "Automated Testing & E2E", "level": "", "description": "" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-synth-1",
+      "title": "Distributed Asynchronous Task Engine",
+      "role": "Lead Architect",
+      "techStack": "Go, Redis, Docker, gRPC, Prometheus",
+      "period": "Fall 2024",
+      "projectUrl": "https://github.com/example/distributed-task-engine",
+      "summary": "Engineered a high-throughput, fault-tolerant job queue system processing 40,000+ simulated events per minute with automated worker health checking and backoff retries.",
+      "highlights": [
+        "Implemented distributed locks using Redis to ensure zero duplicate executions across concurrent worker nodes.",
+        "Engineered exponential backoff and dead-letter queue pipelines for unrecoverable transient errors.",
+        "Built a real-time Prometheus monitoring dashboard to observe task latency percentiles and throughput."
+      ]
+    },
+    {
+      "id": "proj-synth-2",
+      "title": "Algorithmic Market Simulation Platform",
+      "role": "Creator & Maintainer",
+      "techStack": "Python, FastAPI, TypeScript, React, PostgreSQL",
+      "period": "Spring 2024",
+      "projectUrl": "https://github.com/example/market-simulator",
+      "summary": "Constructed an event-driven backtesting platform analyzing historical tick data, calculating risk-adjusted return metrics, and executing automated portfolio strategies.",
+      "highlights": [
+        "Calculated Sharpe ratio, Sortino ratio, and maximum drawdown in real-time across 10,000+ simulated trade iterations.",
+        "Integrated WebSocket streaming to provide interactive sub-second price and equity chart updates."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-synth-1",
+      "role": "Software Engineering Intern",
+      "organization": "Nexus Cloud Technologies",
+      "location": "Seattle, WA (Hybrid)",
+      "period": "June 2024 – August 2024",
+      "description": "Worked on core infrastructure microservices to reduce backend API latency and automate integration testing pipelines.",
+      "highlights": [
+        "Reduced database query latency by 35% across high-traffic endpoints by designing composite indexes and Redis caching layers.",
+        "Authored comprehensive end-to-end integration test suites in TypeScript, increasing codebase test coverage from 68% to 91%."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-synth-1",
+      "title": "AWS Certified Solutions Architect – Associate",
+      "type": "certificate",
+      "issuer": "Amazon Web Services (AWS)",
+      "date": "October 2024",
+      "description": "Validated architectural knowledge of high-availability, fault-tolerant, and secure distributed cloud deployments.",
+      "verificationUrl": ""
+    },
+    {
+      "id": "cert-synth-2",
+      "title": "Global Collegiate Hackathon — 2nd Place",
+      "type": "competition",
+      "issuer": "International Collegiate Tech Association",
+      "date": "March 2024",
+      "description": "Co-built an AI-powered visual assistance tool within a 36-hour sprint competing against 120+ international collegiate teams.",
+      "verificationUrl": ""
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-synth-1",
+      "title": "Dean's Honor List (4 Consecutive Semesters)",
+      "category": "Academic Honors",
+      "type": "individual-achievement",
+      "date": "2022 – 2024",
+      "description": "Maintained cumulative GPA above 3.8 across rigorous coursework in engineering, operating systems, and mathematics."
+    },
+    {
+      "id": "ach-synth-2",
+      "title": "University Open Source Contribution Award",
+      "category": "Software Community",
+      "type": "individual-achievement",
+      "date": "May 2024",
+      "description": "Recognized for significant contributions to collegiate open-source developer tooling and mentoring novice programmers."
+    }
+  ],
+  "leadership": [
+    {
+      "id": "lead-synth-1",
+      "role": "President, Computer Science Student Society",
+      "organization": "Pacific Coast University",
+      "period": "August 2023 – Present",
+      "description": "Direct student organization operations, organize bi-weekly technical workshops, host guest lectures from tech industry leaders, and mentor 80+ junior computer science undergraduates.",
+      "highlights": [
+        "Organized the annual campus hackathon with over 250 registered participants.",
+        "Established weekly peer-mentoring labs for algorithms and data structures coursework."
+      ]
+    }
+  ],
+  "codingProfiles": [],
+  "spokenLanguages": [],
+  "openSource": [],
+  "publications": [],
+  "additionalSections": []
+}
